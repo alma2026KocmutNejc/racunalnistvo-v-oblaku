@@ -6,3 +6,9 @@ body {
 }
 h1 { color: #1a237e; }
 li { margin-bottom: 6px; }
+footer {
+  margin-top: 40px;
+  padding-top: 10px;
+  border-top: 2px solid black;
+  font-size: 14px;
+}
